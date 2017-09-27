@@ -1,0 +1,1 @@
+We are gearing up internally, few more days and our future plan should be visible on this page. To know more about us, follow this link [whitePaper](https://github.com/open-science-org/wiki/blob/master/OSO_white_paper.pdf)
